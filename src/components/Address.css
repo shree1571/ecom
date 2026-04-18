@@ -1,0 +1,22 @@
+.address-container {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+}
+
+.address-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.address-container input,
+.address-container textarea {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.address-container button {
+  padding: 10px;
+  cursor: pointer;
+}

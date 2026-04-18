@@ -1,0 +1,81 @@
+.cart-container {
+  max-width: 600px;   /* 🔥 controls width */
+  margin: 30px auto;  /* center horizontally */
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-item button {
+  margin-left: auto;
+  padding: 6px 10px;
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-item button:hover {
+  background-color: #a71d2a;
+}
+
+.buy-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #22c55e; /* ✅ modern green */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.buy-btn:hover {
+  background-color: #1e7e34;
+}
+
+.cart-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.cart-actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Remove */
+.cart-actions button:first-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Buy single */
+.buy-single-btn {
+  background-color:#22c55e;
+  color: white;
+}
+
+.buy-single-btn:hover {
+  background-color: #1e7e34;
+}
